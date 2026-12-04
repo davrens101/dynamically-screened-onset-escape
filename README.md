@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24694271>
-
 # Unbounded Linear Onset Escape in a Dynamically Screened Full-Band Eliashberg Model with Fast Phonon Modes
+
+Replay three finite checks supporting the unbounded linear onset result in the specified dynamically screened full-band model.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `sh replay/run.sh`.
+
 
 Davis Rens ([`davrens101`](https://github.com/davrens101)) · SuperMatics (acquired 2026) · [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
 
@@ -34,3 +37,5 @@ None of these scripts computes the energy-dependent continuum normal branch, est
 ## License
 
 The paper, including its source and PDF in the GitHub repository, is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Zenodo software archive contains only the replay and supporting software documentation under [Apache-2.0](LICENSE), not the paper or its source.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
