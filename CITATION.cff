@@ -7,19 +7,19 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
     alias: davrens101
 doi: 10.5281/zenodo.24694285
-url: https://supermatics.io/research/dynamically-screened-onset-escape
-repository-code: https://github.com/SuperMatics-Inc/dynamically-screened-onset-escape
+url: https://doi.org/10.5281/zenodo.24694271
+repository-code: https://github.com/davrens101/dynamically-screened-onset-escape
 preferred-citation:
   type: article
   title: Unbounded Linear Onset Escape in a Dynamically Screened Full-Band Eliashberg Model with Fast Phonon Modes
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: 'https://orcid.org/0000-0001-5839-5197'
       alias: davrens101
   doi: 10.5281/zenodo.24694271

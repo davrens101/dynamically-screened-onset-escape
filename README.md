@@ -1,14 +1,14 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/dynamically-screened-onset-escape; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24694271>
 
 # Unbounded Linear Onset Escape in a Dynamically Screened Full-Band Eliashberg Model with Fast Phonon Modes
 
-Davis Rens ([`davrens101`](https://github.com/davrens101)) · SuperMatics Inc. · [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
+Davis Rens ([`davrens101`](https://github.com/davrens101)) · SuperMatics (acquired 2026) · [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
 
 - Preprint: <https://doi.org/10.5281/zenodo.24694271>
 - Software supplement: <https://doi.org/10.5281/zenodo.24694285>
-- Research page: <https://supermatics.io/research/dynamically-screened-onset-escape>
+- Research page: <https://doi.org/10.5281/zenodo.24694271>
 
 The paper proves that the bounded-gap linearized onset has no uniform upper bound across three specified phonon-spectrum families at fixed band and plasma parameters: a single fast positive mode, a co-scaled signed pair under uniform dominance, and a growing positive mode with fixed-frequency negative modes of smaller total strength. Each fixed spectrum covered by the escape results has a finite high-temperature ceiling. These are mathematical model results, not material predictions or measurements. Unlike [the spectral-limit preprint](https://doi.org/10.5281/zenodo.24694259), this work varies the phonons, not the band parameter.
 
